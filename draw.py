@@ -42,6 +42,15 @@ for i, t in enumerate(focus):
     if i: fs.append(f'<rect x="{x - 15}" y="248" width="1" height="18" fill="{TILEB}"/>')
     fs.append(f'<text x="{x}" y="262" class="m" font-size="14" fill="{MUT}">{t}</text>')
     x += len(t) * 8.4 + 30
+# measure the greeting in Geist ExtraBold, so the highlight block behind the name fits it exactly
+from fontTools.ttLib import TTFont
+from fontTools.varLib import instancer
+_g = instancer.instantiateVariableFont(TTFont('fonts/Geist.woff2'), {'wght': 800})
+_cm, _hm, _upm = _g.getBestCmap(), _g['hmtx'].metrics, _g['head'].unitsPerEm
+tw = lambda t, size, ls=0: sum(_hm[_cm[ord(c)]][0] for c in t) * size / _upm + ls * len(t)
+NX = 45 + tw("Hi, I'm", 62, -2.2) + 16   # block starts one word-gap after "Hi, I'm"
+NLS = 0.4                                  # name letter-spacing, a touch looser than the greeting
+NW = tw('Karthik', 62, NLS) + 28           # 14 px padding each side
 scene = base64.b64encode(open('assets/header-scene.gif', 'rb').read()).decode()
 GX, GY, GW, GH = 728, 38, 432, 243
 w('hero', HEAD.format(w=1200, h=320, a="Hi, I'm Karthik S Poojary, software engineer in Bangalore. I build full-stack apps, AI agents and distributed systems. Beside it, an animated pixel-art scene of someone coding at a desk.",
@@ -50,7 +59,11 @@ w('hero', HEAD.format(w=1200, h=320, a="Hi, I'm Karthik S Poojary, software engi
 {card(1200, 320)}
 <g clip-path="url(#cardc)"><rect width="1200" height="3" fill="url(#cp)"/></g>
 <g class="up"><rect x="48" y="69" width="8" height="8" rx="2" fill="url(#cp)"/><text x="66" y="78" class="m" font-size="13" font-weight="600" fill="{MUT}" letter-spacing="2.2">SOFTWARE ENGINEER · BANGALORE, INDIA</text></g>
-<text x="45" y="150" class="s up" font-size="62" font-weight="800" letter-spacing="-2.2" fill="{TXT}" style="animation-delay:.1s">Hi, I'm <tspan fill="url(#cp)">Karthik</tspan></text>
+<text x="45" y="150" class="s up" font-size="62" font-weight="800" letter-spacing="-2.2" fill="{TXT}" style="animation-delay:.1s">Hi, I'm</text>
+<g class="up" style="animation-delay:.2s"><rect x="{NX:.0f}" y="96" width="{NW:.0f}" height="70" rx="12" fill="url(#cp)"/>
+<filter id="er" x="-5%" y="-20%" width="110%" height="140%"><feMorphology operator="erode" radius="1.3"/></filter>
+<text x="{NX + 14:.0f}" y="150" class="s" font-size="62" font-weight="800" letter-spacing="{NLS}" fill="#ffffff">Karthik</text>
+<text x="{NX + 14:.0f}" y="150" class="s" font-size="62" font-weight="800" letter-spacing="{NLS}" fill="{BG}" filter="url(#er)">Karthik</text></g>
 <text x="48" y="196" class="s up" font-size="22" fill="#d4d8ea" style="animation-delay:.2s">I build full-stack apps, AI agents and distributed systems.</text>
 <line x1="48" y1="226.5" x2="660" y2="226.5" stroke="{STROKE}"/>
 <g class="up" style="animation-delay:.35s">{''.join(fs)}</g>
