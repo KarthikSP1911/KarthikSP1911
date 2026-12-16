@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-label="Contributions per month over the last 12 months, from 107 to 994.">
+<style>
+/*FONTS*/
+.s{font-family:'GS',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'GM',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:gr .9s cubic-bezier(.2,.8,.2,1) both}@keyframes gr{from{transform:scaleY(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#16161f"/></pattern>
+<linearGradient id="cp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f8fff"/><stop offset="1" stop-color="#ff2e9f"/></linearGradient>
+<linearGradient id="cpv" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1f8fff"/><stop offset="1" stop-color="#ff2e9f"/></linearGradient>
+<radialGradient id="tl" cx="0" cy="0" r="1"><stop offset="0" stop-color="#1f8fff" stop-opacity=".10"/><stop offset="1" stop-color="#1f8fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="br" cx="1" cy="1" r="1"><stop offset="0" stop-color="#ff2e9f" stop-opacity=".10"/><stop offset="1" stop-color="#ff2e9f" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="370" rx="22" fill="#060609"/><rect width="1200" height="370" rx="22" fill="url(#g)"/><rect width="1200" height="370" rx="22" fill="url(#tl)"/><rect width="1200" height="370" rx="22" fill="url(#br)"/><rect x=".5" y=".5" width="1199" height="369" rx="21.5" fill="none" stroke="#1e1e2c"/>
+<text x="48" y="72" class="s up" font-size="34" font-weight="800" letter-spacing="-1" fill="#f2f4ff">From 107 to <tspan fill="#1f8fff">994</tspan> a month</text>
+<line x1="48" y1="300.5" x2="1152" y2="300.5" stroke="#1e1e2c"/>
+<rect x="60.0" y="297.0" width="66" height="3.0" rx="6" fill="#1f2a48" class="bar" style="animation-delay:0.10s"/>
+<text x="93.0" y="287.0" class="m up" font-size="14" font-weight="600" fill="#c9d3ea" text-anchor="middle" style="animation-delay:0.50s">0</text>
+<text x="93.0" y="326" class="m" font-size="14" fill="#a3a8bf" text-anchor="middle">Jan</text><rect x="152.5" y="279.5" width="66" height="20.5" rx="6" fill="#1f2a48" class="bar" style="animation-delay:0.16s"/>
+<text x="185.5" y="269.5" class="m up" font-size="14" font-weight="600" fill="#c9d3ea" text-anchor="middle" style="animation-delay:0.56s">107</text>
+<text x="185.5" y="326" class="m" font-size="14" fill="#a3a8bf" text-anchor="middle">Feb</text><rect x="245.0" y="294.6" width="66" height="5.4" rx="6" fill="#1f2a48" class="bar" style="animation-delay:0.22s"/>
+<text x="278.0" y="284.6" class="m up" font-size="14" font-weight="600" fill="#c9d3ea" text-anchor="middle" style="animation-delay:0.62s">28</text>
+<text x="278.0" y="326" class="m" font-size="14" fill="#a3a8bf" text-anchor="middle">Mar</text><rect x="337.5" y="282.8" width="66" height="17.2" rx="6" fill="#1f2a48" class="bar" style="animation-delay:0.28s"/>
+<text x="370.5" y="272.8" class="m up" font-size="14" font-weight="600" fill="#c9d3ea" text-anchor="middle" style="animation-delay:0.68s">90</text>
+<text x="370.5" y="326" class="m" font-size="14" fill="#a3a8bf" text-anchor="middle">Apr</text><rect x="430.0" y="289.9" width="66" height="10.1" rx="6" fill="#1f2a48" class="bar" style="animation-delay:0.34s"/>
+<text x="463.0" y="279.9" class="m up" font-size="14" font-weight="600" fill="#c9d3ea" text-anchor="middle" style="animation-delay:0.74s">53</text>
+<text x="463.0" y="326" class="m" font-size="14" fill="#a3a8bf" text-anchor="middle">May</text><rect x="522.5" y="297.0" width="66" height="3.0" rx="6" fill="#1f2a48" class="bar" style="animation-delay:0.40s"/>
+<text x="555.5" y="287.0" class="m up" font-size="14" font-weight="600" fill="#c9d3ea" text-anchor="middle" style="animation-delay:0.80s">6</text>
+<text x="555.5" y="326" class="m" font-size="14" fill="#a3a8bf" text-anchor="middle">Jun</text><rect x="615.0" y="293.3" width="66" height="6.7" rx="6" fill="#1f2a48" class="bar" style="animation-delay:0.46s"/>
+<text x="648.0" y="283.3" class="m up" font-size="14" font-weight="600" fill="#c9d3ea" text-anchor="middle" style="animation-delay:0.86s">35</text>
+<text x="648.0" y="326" class="m" font-size="14" fill="#a3a8bf" text-anchor="middle">Jul</text><rect x="707.5" y="210.5" width="66" height="89.5" rx="6" fill="#1f2a48" class="bar" style="animation-delay:0.52s"/>
+<text x="740.5" y="200.5" class="m up" font-size="14" font-weight="600" fill="#c9d3ea" text-anchor="middle" style="animation-delay:0.92s">468</text>
+<text x="740.5" y="326" class="m" font-size="14" fill="#a3a8bf" text-anchor="middle">Aug</text><rect x="800.0" y="297.0" width="66" height="3.0" rx="6" fill="#1f2a48" class="bar" style="animation-delay:0.58s"/>
+<text x="833.0" y="287.0" class="m up" font-size="14" font-weight="600" fill="#c9d3ea" text-anchor="middle" style="animation-delay:0.98s">9</text>
+<text x="833.0" y="326" class="m" font-size="14" fill="#a3a8bf" text-anchor="middle">Sep</text><rect x="892.5" y="110.0" width="66" height="190.0" rx="6" fill="url(#cpv)" class="bar" style="animation-delay:0.64s"/>
+<text x="925.5" y="100.0" class="m up" font-size="14" font-weight="600" fill="#ff2e9f" text-anchor="middle" style="animation-delay:1.04s">994</text>
+<text x="925.5" y="326" class="m" font-size="14" fill="#a3a8bf" text-anchor="middle">Oct</text><rect x="985.0" y="276.3" width="66" height="23.7" rx="6" fill="#1f2a48" class="bar" style="animation-delay:0.70s"/>
+<text x="1018.0" y="266.3" class="m up" font-size="14" font-weight="600" fill="#c9d3ea" text-anchor="middle" style="animation-delay:1.10s">124</text>
+<text x="1018.0" y="326" class="m" font-size="14" fill="#a3a8bf" text-anchor="middle">Nov</text><rect x="1077.5" y="282.0" width="66" height="18.0" rx="6" fill="#1f2a48" class="bar" style="animation-delay:0.76s"/>
+<text x="1110.5" y="272.0" class="m up" font-size="14" font-weight="600" fill="#c9d3ea" text-anchor="middle" style="animation-delay:1.16s">94</text>
+<text x="1110.5" y="326" class="m" font-size="14" fill="#a3a8bf" text-anchor="middle">Dec</text><text x="1110.5" y="346" class="m" font-size="12" fill="#6a6f88" text-anchor="middle">so far</text>
+</svg>

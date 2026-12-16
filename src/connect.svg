@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="Let's connect">
+<style>
+/*FONTS*/
+.s{font-family:'GS',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'GM',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#16161f"/></pattern>
+<linearGradient id="cp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f8fff"/><stop offset="1" stop-color="#ff2e9f"/></linearGradient>
+<linearGradient id="cpv" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1f8fff"/><stop offset="1" stop-color="#ff2e9f"/></linearGradient>
+<radialGradient id="tl" cx="0" cy="0" r="1"><stop offset="0" stop-color="#1f8fff" stop-opacity=".10"/><stop offset="1" stop-color="#1f8fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="br" cx="1" cy="1" r="1"><stop offset="0" stop-color="#ff2e9f" stop-opacity=".10"/><stop offset="1" stop-color="#ff2e9f" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="130" rx="22" fill="#060609"/><rect width="1200" height="130" rx="22" fill="url(#g)"/><rect width="1200" height="130" rx="22" fill="url(#tl)"/><rect width="1200" height="130" rx="22" fill="url(#br)"/><rect x=".5" y=".5" width="1199" height="129" rx="21.5" fill="none" stroke="#1e1e2c"/>
+<text x="48" y="68" class="s up" font-size="34" font-weight="800" letter-spacing="-1" fill="#f2f4ff">Let's <tspan fill="url(#cp)">connect</tspan></text>
+<text x="48" y="100" class="m up" font-size="14" fill="#6a6f88" style="animation-delay:.1s">linkedin  ·  x  ·  email  ·  discord  ·  medium  ·  whatsapp</text>
+<text x="1152" y="68" class="m up" font-size="14" fill="#6a6f88" text-anchor="end">pick any, I'll reply</text>
+</svg>

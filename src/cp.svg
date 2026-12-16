@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 376" width="1200" height="376" role="img" aria-label="Competitive programming: 1200+ problems solved, LeetCode peak rating 1614, Pupil on Codeforces, 3 star on CodeChef. 3rd place of 1000+ teams at the MCP to the Moon hackathon. Foundation for Excellence scholar.">
+<style>
+/*FONTS*/
+.s{font-family:'GS',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'GM',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#16161f"/></pattern>
+<linearGradient id="cp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f8fff"/><stop offset="1" stop-color="#ff2e9f"/></linearGradient>
+<linearGradient id="cpv" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1f8fff"/><stop offset="1" stop-color="#ff2e9f"/></linearGradient>
+<radialGradient id="tl" cx="0" cy="0" r="1"><stop offset="0" stop-color="#1f8fff" stop-opacity=".10"/><stop offset="1" stop-color="#1f8fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="br" cx="1" cy="1" r="1"><stop offset="0" stop-color="#ff2e9f" stop-opacity=".10"/><stop offset="1" stop-color="#ff2e9f" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="376" rx="22" fill="#060609"/><rect width="1200" height="376" rx="22" fill="url(#g)"/><rect width="1200" height="376" rx="22" fill="url(#tl)"/><rect width="1200" height="376" rx="22" fill="url(#br)"/><rect x=".5" y=".5" width="1199" height="375" rx="21.5" fill="none" stroke="#1e1e2c"/>
+<text x="48" y="72" class="s up" font-size="34" font-weight="800" letter-spacing="-1" fill="#f2f4ff">Competitive programming</text>
+<text x="1152" y="70" class="m up" font-size="14" fill="#6a6f88" text-anchor="end">and a few wins</text>
+<g class="up" style="animation-delay:0.15s"><rect x="48" y="104" width="258" height="160" rx="16" fill="url(#cp)" stroke="none"/>
+<text x="70" y="174" class="s" font-size="56" font-weight="800" letter-spacing="-2" fill="#000000">1200+</text>
+<text x="70" y="212" class="m" font-size="13" fill="#10233a">problems solved across</text><text x="70" y="234" class="m" font-size="13" fill="#10233a">LeetCode, CF, CodeChef, TUF</text></g><g class="up" style="animation-delay:0.25s"><rect x="330" y="104" width="258" height="160" rx="16" fill="#0c0c13" stroke="#1e1e2c"/>
+<text x="352" y="174" class="s" font-size="56" font-weight="800" letter-spacing="-2" fill="#f2f4ff">1614</text>
+<text x="352" y="212" class="m" font-size="13" fill="#a3a8bf">LeetCode peak</text><text x="352" y="234" class="m" font-size="13" fill="#a3a8bf">contest rating</text></g><g class="up" style="animation-delay:0.35s"><rect x="612" y="104" width="258" height="160" rx="16" fill="#0c0c13" stroke="#1e1e2c"/>
+<text x="634" y="174" class="s" font-size="56" font-weight="800" letter-spacing="-2" fill="#f2f4ff">Pupil</text>
+<text x="634" y="212" class="m" font-size="13" fill="#a3a8bf">Codeforces</text><text x="634" y="234" class="m" font-size="13" fill="#a3a8bf">rank</text></g><g class="up" style="animation-delay:0.45s"><rect x="894" y="104" width="258" height="160" rx="16" fill="#0c0c13" stroke="#1e1e2c"/>
+<text x="916" y="174" class="s" font-size="56" font-weight="800" letter-spacing="-2" fill="#f2f4ff">3 star</text>
+<text x="916" y="212" class="m" font-size="13" fill="#a3a8bf">CodeChef</text><text x="916" y="234" class="m" font-size="13" fill="#a3a8bf">rating</text></g><g class="up" style="animation-delay:0.60s"><rect x="48" y="290" width="495" height="44" rx="22" fill="#0c0c13" stroke="#ff2e9f"/><text x="70" y="318" class="m" font-size="15" font-weight="700" fill="#ff2e9f">3rd place<tspan font-weight="400" fill="#c9d3ea" font-size="14" dx="12">of 1000+ teams · MCP to the Moon hackathon</tspan></text></g><g class="up" style="animation-delay:0.70s"><rect x="557.2" y="290" width="484" height="44" rx="22" fill="#0c0c13" stroke="#1f8fff"/><text x="579.2" y="318" class="m" font-size="15" font-weight="700" fill="#1f8fff">Scholar<tspan font-weight="400" fill="#c9d3ea" font-size="14" dx="12">Foundation for Excellence (FFE) Scholarship</tspan></text></g>
+</svg>

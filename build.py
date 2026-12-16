@@ -1,0 +1,25 @@
+# Inline subset copies of the fonts (Geist, Geist Mono) into each SVG, so GitHub shows the real type.
+# Run: python build.py (needs fonttools + brotli). Reads src/*.svg, writes img/*.svg
+import base64, glob, io, os, re, sys
+from fontTools import subset
+from fontTools.ttLib import TTFont
+MEDIA = 'fonts'  # Geist and Geist Mono, SIL Open Font License (fonts/LICENSE-Geist.txt)
+FONTS = {'GS': 'Geist.woff2', 'GM': 'GeistMono.woff2'}
+os.makedirs('img', exist_ok=True)
+
+def face(name, text):
+    f = TTFont(os.path.join(MEDIA, FONTS[name]))
+    opt = subset.Options(flavor='woff2', layout_features=['kern']); opt.drop_tables += ['meta']
+    s = subset.Subsetter(opt)
+    s.populate(text=text); s.subset(f)
+    b = io.BytesIO(); f.flavor = 'woff2'; f.save(b)
+    return "@font-face{font-family:'%s';src:url(data:font/woff2;base64,%s) format('woff2');font-weight:100 900}" % (name, base64.b64encode(b.getvalue()).decode())
+
+for src in sorted(glob.glob('src/*.svg')):
+    svg = open(src, encoding='utf-8').read()
+    text = ''.join(re.findall(r'>([^<>]+)<', re.sub(r'<style>.*?</style>', '', svg, flags=re.S))) + ' '
+    used = [n for n in FONTS if f"'{n}'" in svg]
+    svg = svg.replace('/*FONTS*/', ''.join(face(n, text) for n in used))
+    out = 'img/' + os.path.basename(src)
+    open(out, 'w', encoding='utf-8').write(svg)
+    print(out, round(len(svg) / 1024), 'KB')

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 167 56" width="167" height="56" role="img" aria-label="Portfolio">
+<style>
+/*FONTS*/
+.s{font-family:'GS',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'GM',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g transform="translate(0 10)"><rect x="1" y="1" width="165" height="44" rx="12" fill="#1f8fff" stroke="#1f8fff"/>
+<g fill="none" stroke="#000000" stroke-width="2"><circle cx="31" cy="23" r="10"/><ellipse cx="31" cy="23" rx="4.5" ry="10"/><line x1="21" y1="23" x2="41" y2="23"/><path d="M23 17 H39 M23 29 H39" stroke-width="1.5"/></g>
+<text x="54" y="29" class="m" font-size="17" font-weight="700" fill="#000000">Portfolio</text></g>
+</svg>
