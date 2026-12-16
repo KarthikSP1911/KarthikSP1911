@@ -61,9 +61,7 @@ w('hero', HEAD.format(w=1200, h=320, a="Hi, I'm Karthik S Poojary, software engi
 <g class="up"><rect x="48" y="69" width="8" height="8" rx="2" fill="url(#cp)"/><text x="66" y="78" class="m" font-size="13" font-weight="600" fill="{MUT}" letter-spacing="2.2">SOFTWARE ENGINEER · BANGALORE, INDIA</text></g>
 <text x="45" y="150" class="s up" font-size="62" font-weight="800" letter-spacing="-2.2" fill="{TXT}" style="animation-delay:.1s">Hi, I'm</text>
 <g class="up" style="animation-delay:.2s"><rect x="{NX:.0f}" y="96" width="{NW:.0f}" height="70" rx="12" fill="url(#cp)"/>
-<filter id="er" x="-5%" y="-20%" width="110%" height="140%"><feMorphology operator="erode" radius="1.3"/></filter>
-<text x="{NX + 14:.0f}" y="150" class="s" font-size="62" font-weight="800" letter-spacing="{NLS}" fill="#ffffff">Karthik</text>
-<text x="{NX + 14:.0f}" y="150" class="s" font-size="62" font-weight="800" letter-spacing="{NLS}" fill="{BG}" filter="url(#er)">Karthik</text></g>
+<text x="{NX + 14:.0f}" y="150" class="s" font-size="62" font-weight="800" letter-spacing="{NLS}" fill="{BG}">Karthik</text></g>
 <text x="48" y="196" class="s up" font-size="22" fill="#d4d8ea" style="animation-delay:.2s">I build full-stack apps, AI agents and distributed systems.</text>
 <line x1="48" y1="226.5" x2="660" y2="226.5" stroke="{STROKE}"/>
 <g class="up" style="animation-delay:.35s">{''.join(fs)}</g>
