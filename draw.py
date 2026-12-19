@@ -192,21 +192,19 @@ projects = [('msr-insight', 'MSR Insight', 'JAN – MAY 2026', ['AI academic rep
             ('leetforce', 'LeetForce', 'DEC 2025 – JAN 2026', ['Distributed online code judge with', 'an nsjail sandbox and live verdicts.'], '4', 'languages, verdicts over SSE',
              ['Go', 'Redis Streams', 'nsjail', 'Kubernetes', 'Prometheus', 'Grafana'])]
 for i, (key, name, when, desc, big, unit, tech) in enumerate(projects):
-    tx, ty, ch = 32, 264, []
+    tx, ty, ch = 32, 192, []
     for t in tech:
         cw = len(t) * 7.2 + 20
         if tx + cw > 358: tx, ty = 32, ty + 34
         ch.append(f'<rect x="{tx}" y="{ty}" width="{cw:.0f}" height="26" rx="13" fill="{TILE}" stroke="{TILEB}"/><text x="{tx + 10}" y="{ty + 17}" class="m" font-size="12" fill="#c9d3ea">{t}</text>')
         tx += cw + 8
     acc = [BL, PK, PU][i]
-    w(f'proj-{key}', HEAD.format(w=390, h=ty + 58, a=f'{name}: {" ".join(desc)} {big} {unit}. Built with {", ".join(tech)}. Open the repo.', css='') + DEFS + card(390, ty + 58) + f'''
+    w(f'proj-{key}', HEAD.format(w=390, h=ty + 58, a=f'{name}: {" ".join(desc)} Built with {", ".join(tech)}. Open the repo.', css='') + DEFS + card(390, ty + 58) + f'''
 <rect x="32" y="30" width="34" height="5" rx="2.5" fill="{acc}"/>
 <text x="32" y="62" class="m up" font-size="12" font-weight="600" fill="{MUT}" letter-spacing=".5">{when}</text>
 <text x="30" y="104" class="s up" font-size="34" font-weight="800" letter-spacing="-1" fill="{TXT}" style="animation-delay:.1s">{name}</text>
 <g class="up" style="animation-delay:.2s"><rect x="314" y="30" width="44" height="34" rx="10" fill="{TILE}" stroke="{acc}"/><text x="336" y="53" class="m" font-size="16" font-weight="700" fill="{acc}" text-anchor="middle">→</text></g>
 <text x="32" y="136" class="s" font-size="16" fill="{MUT}">{desc[0]}</text><text x="32" y="158" class="s" font-size="16" fill="{MUT}">{desc[1]}</text>
-<text x="30" y="226" class="s up" font-size="54" font-weight="800" letter-spacing="-2" fill="url(#cp)" style="animation-delay:.3s">{big}</text>
-<text x="32" y="246" class="m" font-size="13" fill="#c9d3ea">{unit}</text>
 <g class="up" style="animation-delay:.4s">{''.join(ch)}</g>
 </svg>''')
 
